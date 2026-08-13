@@ -1,0 +1,6 @@
+# 忽略运行生成的结果文件
+output_*.md
+time_log.csv
+
+# 忽略 Python 缓存
+__pycache__/
